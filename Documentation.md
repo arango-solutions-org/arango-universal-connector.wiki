@@ -1,4 +1,4 @@
-> Generated from [`docs/README.md`](https://github.com/arango-solutions/arango-universal-connector/blob/main/docs/README.md) at `a171732`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/README.md`](https://github.com/arango-solutions/arango-universal-connector/blob/main/docs/README.md) at `6e7243d`. Edit the file in the repo; changes made here are overwritten.
 
 # Docs
 
@@ -13,6 +13,7 @@ configuration, how sync works, its document shape, privacy and troubleshooting.
 |---|---|---|---|---|---|
 | Slack | `slack` | `message` | push (Socket Mode) | Messages, thread replies and edits from allowlisted channels, in real time. | [Slack docs](Slack-source) |
 | Gmail | `gmail` | `email`, `attachment` | poll (Gmail history API) | Email from selected mailboxes and labels, incrementally, with optional attachments and text extraction. | [Gmail docs](Gmail-source) |
+| Jira | `jira` | `issue`, `comment` | poll (incremental JQL) | Issues and comments from selected Jira Cloud projects, incrementally. | [Jira docs](Jira-source) |
 <!-- END GENERATED: catalogue -->
 
 ## Adding a source

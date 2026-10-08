@@ -1,4 +1,4 @@
-> Generated from [`docs/sources/_template.md`](https://github.com/arango-solutions/arango-universal-connector/blob/main/docs/sources/_template.md) at `a171732`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/sources/_template.md`](https://github.com/arango-solutions/arango-universal-connector/blob/main/docs/sources/_template.md) at `6e7243d`. Edit the file in the repo; changes made here are overwritten.
 
 # <Source name> source
 
