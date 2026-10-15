@@ -1,4 +1,4 @@
-> Generated from [`docs/README.md`](https://github.com/arango-solutions/arango-universal-connector/blob/main/docs/README.md) at `6e7243d`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/README.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/README.md) at `8f767be`. Edit the file in the repo; changes made here are overwritten.
 
 # Docs
 
