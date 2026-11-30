@@ -1,4 +1,4 @@
-> Generated from [`docs/README.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/README.md) at `2ee2fa2`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/README.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/README.md) at `dadbc41`. Edit the file in the repo; changes made here are overwritten.
 
 # Docs
 
@@ -14,7 +14,13 @@ configuration, how sync works, its document shape, privacy and troubleshooting.
 | Slack | `slack` | `message` | push (Socket Mode) | `channel_history`, `get_thread` | Messages, thread replies and edits from allowlisted channels, in real time. | [Slack docs](Slack-source) |
 | Gmail | `gmail` | `email`, `attachment` | poll (Gmail history API) | `export`, `get_thread`, `search` | Email from selected mailboxes and labels, incrementally, with optional attachments and text extraction. | [Gmail docs](Gmail-source) |
 | Jira | `jira` | `issue`, `comment` | poll (incremental JQL) | `export`, `get_issue`, `search` | Issues and comments from selected Jira Cloud projects, incrementally. | [Jira docs](Jira-source) |
+| Databricks | `databricks` | `row` | poll (Delta change data feed) | — | Rows of selected Delta tables: a snapshot, then their change data feed. Local Delta Lake tables stand in for Databricks for now. | [Databricks docs](Databricks-source) |
 <!-- END GENERATED: catalogue -->
+
+## Graph sink
+
+`SINK=arango_graph` writes table rows as vertices and edges of a named graph, following
+a mapping file: [graph-sink.md](Graph-sink).
 
 ## Links
 

@@ -1,4 +1,4 @@
-> Generated from [`docs/sources/slack.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/sources/slack.md) at `2ee2fa2`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/sources/slack.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/sources/slack.md) at `dadbc41`. Edit the file in the repo; changes made here are overwritten.
 
 # Slack source
 
