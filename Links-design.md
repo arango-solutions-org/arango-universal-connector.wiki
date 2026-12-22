@@ -1,4 +1,4 @@
-> Generated from [`docs/design/links.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/design/links.md) at `dadbc41`. Edit the file in the repo; changes made here are overwritten.
+> Generated from [`docs/design/links.md`](https://github.com/arango-solutions-org/arango-universal-connector/blob/main/docs/design/links.md) at `c20348e`. Edit the file in the repo; changes made here are overwritten.
 
 # Design: ArangoDB Platform Links
 
